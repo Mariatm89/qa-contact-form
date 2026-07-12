@@ -20,18 +20,18 @@ Evaluar el formulario **Contact Us** mediante pruebas funcionales, identificar d
 Este repositorio está dividido en carpetas para mantener una estructura limpia y profesional:
 
 - **Casos de prueba**  
-  Ubicación: `/test-cases/casos_de_prueba.md`
+  Ubicación: `/02-test-cases/casos_de_prueba.md`
 
 - **Bug report**  
-  Ubicación: `/bug-report/bug_contact_form.md`
+  Ubicación: `/03-bug-report/bug_contact_form.md`
 
 - **Código**  
   Ejercicio técnico Ping/Pong en Python.  
-  Ubicación: `/code/ping_pong.py`
+  Ubicación: `/04-code/ping_pong.py`
 
 - **Documentación original**  
   Archivo PDF de la prueba técnica 
-  Ubicación: `/docs/prueba_tecnica_contact_form.pdf`
+  Ubicación: `/01-docs/prueba_tecnica_contact_form.pdf`
 
 ---
 
@@ -68,13 +68,13 @@ Para el diseño de pruebas y reporte de incidencias.
 ## 🟦 Cómo navegar por el proyecto
 
 - **Para ver los casos de prueba:**
-/test-cases/casos_de_prueba.md
+/02-test-cases/casos_de_prueba.md
 
 - **Para ver el bug report:**
-/bug-report/bug_contact_form.md
+/03-bug-report/bug_contact_form.md
 
 - **Para ver el código:**
-/code/ping_pong.py
+/04-code/ping_pong.py
 
 ## 🟦 Cómo navegar por el proyecto
 
